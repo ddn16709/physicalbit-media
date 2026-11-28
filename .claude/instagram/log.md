@@ -21,3 +21,5 @@ Times are Baghdad time.
 | 2026-12-04 10:00 | IG | 007-blackhole | Squeeze Earth into a black hole and it would be about the size of a marble. | scheduled |
 | 2026-12-04 18:00 | TikTok | 003-printer | How a printer prints and copies, in slow motion. | scheduled |
 | 2026-12-06 10:00 | IG | 008-pi | Roll a wheel one full turn and it travels exactly pi times its width. | scheduled |
+| 2026-12-05 18:00 | TikTok | 009-4d-vo | What is the 4th dimension? To meet a friend you need 4 numbers, not 3... | scheduled, Metricool 445835291, voiceover Udem, AI label on |
+| 2026-12-08 10:00 | IG | 009-4d-vo | To meet a friend you need 4 numbers, not 3. The 4th is time. | scheduled, Metricool 445834646, hook "Meeting a friend takes 4 numbers. Not 3." scored 80.8, voiceover Udem, AI label on |
