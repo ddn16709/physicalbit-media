@@ -1,8 +1,8 @@
 # voice.md — @physicalbit
 
 Every skill in `.claude/skills/ig-*` reads this file. It was drafted on
-2026-11-28 from the account's real captions and Metricool data. Lines marked
-`{{...}}` are still unknown: fill them in, or tell Claude and it will.
+2026-11-28 from the account's real captions and Metricool data. Updated the same day
+with the owner's answers. Lines marked `{{...}}` are still unknown: fill them in, or tell Claude and it will.
 
 ---
 
@@ -15,7 +15,8 @@ Every skill in `.claude/skills/ig-*` reads this file. It was drafted on
 - **Who I am talking to:** curious people who never liked physics class but
   love a "wait, really?" fact: teens, students, and adults who share science
   clips with friends. English-speaking feed.
-- **What I sell:** {{nothing yet / what the account will sell later}}
+- **What I sell:** nothing. The account is pure content for now, so every
+  post is built for reach (shares, saves, follows), never for a sale.
 
 ## What I sound like
 
@@ -36,9 +37,15 @@ Every skill in `.claude/skills/ig-*` reads this file. It was drafted on
 - **Emoji in captions:** one at most, at the end of the first line, or none.
   The newer captions use none.
 - **Face on camera:** faceless. Every reel is 2D pixel-art animation.
-- **Voiceover or to-camera:** {{voiceover / music only + on-screen text}}
+- **Voiceover or to-camera:** neither. No voiceover for now: music plus
+  on-screen text over the animation. So in `/ig-reel` the on-screen cards ARE
+  the script, and the hook is the first card (6 words or fewer) on screen at
+  frame 1, with motion already happening behind it. Skip the spoken-script
+  step.
 - **Format:** vertical 1080x1920, 28 to 42 seconds, slow motion of the key moment.
-- **Pace:** {{wpm, if there is a voiceover}}
+- **Pace:** no spoken pace. To time on-screen cards, run `beats.py` on the
+  card list with `--wpm 150`, a reading pace that leaves each card up long
+  enough to read on a phone while the animation plays.
 
 ## My positions
 
@@ -77,7 +84,8 @@ Real facts already used in published reels (do not repeat a hook within two week
 - **Instagram:** a share prompt, e.g. "Send this to the friend who loves space."
   One ask per caption.
 - **TikTok:** a guess question, e.g. "Which colour bends the most?"
-- **My keyword CTA, if I use one:** {{none yet}}
-- **Where my link goes:** {{bio link, if any}}
+- **My keyword CTA, if I use one:** none. Nothing to sell, so no keyword or
+  DM funnel. `/ig-dm` keyword delivery does not apply to this account.
+- **Where my link goes:** no link.
 - **Hashtags:** 4, never more than 5. Always `#physics` (or `#math`) plus 3
   specific topic tags. Never `#viral`, `#fyp`, `#explorepage`.
