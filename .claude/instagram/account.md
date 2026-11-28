@@ -12,7 +12,7 @@ account. Posting goes through **Metricool**, and only after the user approves.
 | Networks connected | Instagram `@physicalbit`, TikTok `@physicalbit` |
 | Timezone | `Asia/Baghdad` (all times below are Baghdad time) |
 | Video files | `reels/NNN-topic-v2.mp4` in this repo (1080x1920, 28-42 s). Use the `-v2` file: it has side safe margins for tall phones. |
-| Public media URL | `https://raw.githubusercontent.com/ddn16709/physicalbit-media/main/reels/<file>`. Metricool needs a public URL, so the file has to be on `main` first. |
+| Public media URL | `https://raw.githubusercontent.com/ddn16709/physicalbit-media/<branch>/reels/<file>`. The repo is public, so a pushed working branch works as well as `main`. Metricool copies the file to its own storage (`static.metricool.com`) when the post is created, so the URL only has to work at that moment. |
 
 ## Posting slots
 
@@ -56,6 +56,10 @@ and said yes (for example "yes", "انشر", "اعتمد"):
 
    For TikTok use `providers: [{"network": "tiktok"}]` with
    `tiktokData: {"privacyOption": "PUBLIC_TO_EVERYONE", "title": "<short title>"}`.
+   **Voiceover reels** (009 on) use an AI voice, so set
+   `"isAiGenerated": true` in `instagramData` and `"isAigc": true` in
+   `tiktokData`. Set `videoCoverMilliseconds` to a moment when the title
+   card is fully typed (about 2000 for reel 009).
 3. Add a row to `log.md` (date, network, file, hook formula, first line, Metricool post id).
 4. Give the user the `plannerUrl` from the response.
 

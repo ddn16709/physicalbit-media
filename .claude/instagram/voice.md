@@ -37,15 +37,38 @@ with the owner's answers. Lines marked `{{...}}` are still unknown: fill them in
 - **Emoji in captions:** one at most, at the end of the first line, or none.
   The newer captions use none.
 - **Face on camera:** faceless. Every reel is 2D pixel-art animation.
-- **Voiceover or to-camera:** neither. No voiceover for now: music plus
-  on-screen text over the animation. So in `/ig-reel` the on-screen cards ARE
-  the script, and the hook is the first card (6 words or fewer) on screen at
-  frame 1, with motion already happening behind it. Skip the spoken-script
-  step.
-- **Format:** vertical 1080x1920, 28 to 42 seconds, slow motion of the key moment.
-- **Pace:** no spoken pace. To time on-screen cards, run `beats.py` on the
-  card list with `--wpm 150`, a reading pace that leaves each card up long
-  enough to read on a phone while the animation plays.
+- **Voiceover or to-camera:** voiceover, from reel 009 on (approved
+  2026-11-28). One fixed voice for every reel:
+  - ElevenLabs voice **Udem - Calm & Clear Educational Narrator**,
+    `voice_id: g4XAeWx0tMolN1G3c3P5`, model `eleven_v4`, English.
+  - Calm and clear, never hyped. At most one audio tag per reel, such as
+    `[curious]` on the guess question.
+  - The on-screen cards stay. Many people watch muted, so every key number
+    and word is still on screen.
+  - In `/ig-reel`, write the spoken line and the on-screen line separately,
+    as the skill says. The spoken hook is 7 words or fewer and must end
+    before 3 seconds.
+  - Write numbers as digits in the ElevenLabs prompt ("4 numbers", "87%").
+  - The last spoken line echoes a word from the hook, so the replay loops.
+  - Every voiceover reel is posted with the AI-content label on (see
+    `account.md`).
+- **Format:** vertical 1080x1920, slow motion of the key moment. 28 to 42 seconds;
+  voiceover reels land near 40.
+- **Pace:** Udem reads about 158 wpm (reel 009: 101 words in 38.3 s with
+  pauses). Time the spoken script with `beats.py --wpm 158`.
+
+## Voiceover workflow (what worked on reel 009)
+
+1. Run the script through `/ig-human` until it is a PASS before spending credits.
+2. `creative_generate_speech` with the voice above. Leave it at the default
+   2 takes, then pick the take whose hook sentence ends first.
+3. Download the take. The file host is `elevenlabsusercontent.com`, which only
+   the **physicalbit-media** cloud environment allows.
+4. Find the paragraph breaks with
+   `ffmpeg -i take.mp3 -af silencedetect=noise=-40dB:d=0.25 -f null -`, and
+   start each scene where its sentence starts. Put the guess countdown after
+   the question, not over it.
+5. Lower the music about 60% under the voice. Master to -17 LUFS, peak -1 dB.
 
 ## My positions
 
