@@ -23,4 +23,8 @@ Times are Baghdad time.
 | 2026-12-05 10:00 | TikTok | 001-rainbow | How a rainbow forms, in slow motion. | scheduled, Metricool 446133229. Moved from Nov 29 to make room for 009, then to 10:00 (best time) |
 | 2026-12-06 10:00 | TikTok | 007-blackhole | How a black hole forms, in slow motion. A giant star collapses in a few seconds... | scheduled, Metricool 446134667. First time on TikTok |
 | 2026-12-07 10:00 | IG | 008-pi | Roll a wheel one full turn and it travels exactly pi times its width. | scheduled, Metricool 446132953. Moved off Sunday Dec 6 (best time) |
+| 2026-12-07 18:00 | TikTok | 010-sea | Why is the sea blue? Water eats red light 70 times faster than blue... | scheduled, Metricool 446181439, series part 1/2, voiceover Udem, AI label on |
+| 2026-12-08 10:00 | TikTok | 011-sky | Why is the sky blue? It's not the sea... | scheduled, Metricool 446181469, series part 2/2, voiceover Udem, AI label on |
 | 2026-12-09 10:00 | IG | 005-cat | Upside down, nothing to push on, and still feet first... | scheduled, Metricool 446132993. Moved from Nov 30 to make room for 009, then to Wednesday (best time) |
+| 2026-12-11 10:00 | IG | 010-sea | Water isn't clear. It eats red light 70 times faster than blue. | scheduled, Metricool 446181511, hook "Your water actually eats red 70 times faster." 77.8, AI label on |
+| 2026-12-14 10:00 | IG | 011-sky | The ocean doesn't paint your sky. Air scatters blue about 6 times more than red. | scheduled, Metricool 446181536, hook "The ocean doesn't paint your sky.", AI label on |
