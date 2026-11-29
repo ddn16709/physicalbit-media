@@ -16,11 +16,16 @@ account. Posting goes through **Metricool**, and only after the user approves.
 
 ## Posting slots
 
-- **Instagram Reel:** 10:00, every second day. Metricool's best-time data
-  (week of 2026-11-30) puts the daily peak at 10:00 on every day, with a
-  second, smaller peak at 18:00. Saturday and Sunday reach about half of the
-  weekday level.
-- **TikTok:** 18:00, daily.
+Set from Metricool's best-time data on 2026-11-29 (`getBestTimeToPostByNetwork`,
+Baghdad time). Re-check it once a month.
+
+- **Instagram Reel:** 10:00 on Monday, Wednesday and Friday. 10:00 is the
+  peak hour on every day of the week (11:00 is second). Saturday and Sunday
+  get about half the weekday activity (Sun 10:00 = 2,582 vs Fri 10:00 =
+  6,734), so a reel that lands on a weekend moves to the next weekday.
+- **TikTok:** daily at 10:00, except Monday at 18:00 (Monday's peak:
+  1,096 vs 1,089 at 10:00). Wednesday to Friday are the strongest days, and
+  Saturday and Sunday run about 60% of them.
 - The skill pack's own rule still applies: the first two seconds matter far
   more than the hour.
 

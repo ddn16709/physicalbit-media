@@ -1,4 +1,4 @@
-# plan.md — @physicalbit, Dec 6 to Dec 20 2026
+# plan.md — @physicalbit, Dec 6 to Dec 23 2026
 
 Written by `/ig-plan` on 2026-11-29. `/ig-reel` reads this to know what is next.
 Times are Baghdad time. Nothing here is scheduled until the owner approves the
@@ -42,21 +42,25 @@ Backlog, not ready yet:
 
 ## Proposed calendar
 
+Slots follow `account.md` (re-timed to Metricool's best times on Nov 29):
+Instagram Mon/Wed/Fri 10:00, TikTok 10:00 (Monday 18:00). The existing
+queue now runs to IG Wed Dec 9 and TikTok Sat Dec 5.
+
 | date | network | what |
 | --- | --- | --- |
-| Sun Dec 6 18:00 | TikTok | 007-blackhole. Already made, never posted on TikTok. Needs a TikTok caption only |
-| Wed Dec 9 18:00 | TikTok | 010 sky |
-| Thu Dec 10 10:00 | IG | 010 sky |
-| Fri Dec 11 18:00 | TikTok | 011 popcorn |
-| Sat Dec 12 10:00 | IG | 011 popcorn |
-| Sun Dec 13 18:00 | TikTok | 012 paper |
-| Mon Dec 14 10:00 | IG | 012 paper |
-| Tue Dec 15 18:00 | TikTok | 013 lightning |
-| Wed Dec 16 10:00 | IG | 013 lightning |
-| Thu Dec 17 18:00 | TikTok | 014 plane |
-| Fri Dec 18 10:00 | IG | 014 plane |
-| Sat Dec 19 18:00 | TikTok | 015 ice |
-| Sun Dec 20 10:00 | IG | 015 ice |
+| Sun Dec 6 10:00 | TikTok | 007-blackhole. Already made, never posted on TikTok. Needs its TikTok caption approved |
+| Thu Dec 10 10:00 | TikTok | 010 sky |
+| Fri Dec 11 10:00 | IG | 010 sky |
+| Sun Dec 13 10:00 | TikTok | 011 popcorn |
+| Mon Dec 14 10:00 | IG | 011 popcorn |
+| Tue Dec 15 10:00 | TikTok | 012 paper |
+| Wed Dec 16 10:00 | IG | 012 paper |
+| Thu Dec 17 10:00 | TikTok | 013 lightning |
+| Fri Dec 18 10:00 | IG | 013 lightning |
+| Sun Dec 20 10:00 | TikTok | 014 plane |
+| Mon Dec 21 10:00 | IG | 014 plane |
+| Tue Dec 22 10:00 | TikTok | 015 ice |
+| Wed Dec 23 10:00 | IG | 015 ice |
 
 Open question for the owner: TikTok has been daily. One new reel every 2
 days keeps the quality up. Daily TikTok means either reposting older reels
