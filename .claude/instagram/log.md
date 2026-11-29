@@ -21,5 +21,6 @@ Times are Baghdad time.
 | 2026-12-04 10:00 | IG | 007-blackhole | Squeeze Earth into a black hole and it would be about the size of a marble. | scheduled |
 | 2026-12-04 10:00 | TikTok | 003-printer | How a printer prints and copies, in slow motion. | scheduled, Metricool 446133203 (best time) |
 | 2026-12-05 10:00 | TikTok | 001-rainbow | How a rainbow forms, in slow motion. | scheduled, Metricool 446133229. Moved from Nov 29 to make room for 009, then to 10:00 (best time) |
+| 2026-12-06 10:00 | TikTok | 007-blackhole | How a black hole forms, in slow motion. A giant star collapses in a few seconds... | scheduled, Metricool 446134667. First time on TikTok |
 | 2026-12-07 10:00 | IG | 008-pi | Roll a wheel one full turn and it travels exactly pi times its width. | scheduled, Metricool 446132953. Moved off Sunday Dec 6 (best time) |
 | 2026-12-09 10:00 | IG | 005-cat | Upside down, nothing to push on, and still feet first... | scheduled, Metricool 446132993. Moved from Nov 30 to make room for 009, then to Wednesday (best time) |
