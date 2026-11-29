@@ -48,7 +48,7 @@ queue now runs to IG Wed Dec 9 and TikTok Sat Dec 5.
 
 | date | network | what |
 | --- | --- | --- |
-| Sun Dec 6 10:00 | TikTok | 007-blackhole. Already made, never posted on TikTok. Needs its TikTok caption approved |
+| Sun Dec 6 10:00 | TikTok | 007-blackhole. Scheduled (Metricool 446134667) |
 | Thu Dec 10 10:00 | TikTok | 010 sky |
 | Fri Dec 11 10:00 | IG | 010 sky |
 | Sun Dec 13 10:00 | TikTok | 011 popcorn |
